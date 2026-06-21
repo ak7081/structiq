@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-dashboard",
+      "description": "Premium civil engineering dashboard showing quantity surveying charts, material estimation tables, and structural visualizations",
+      "imageUrl": "https://picsum.photos/seed/eng-dashboard-2024/1400/900",
+      "imageHint": "construction dashboard interface"
+    },
+    {
+      "id": "site-visualization",
+      "description": "Modern construction site with architectural precision and engineering overlays",
+      "imageUrl": "https://picsum.photos/seed/const-site-premium/1200/800",
+      "imageHint": "modern construction site"
+    },
+    {
+      "id": "brick-bg",
+      "description": "Premium masonry construction",
+      "imageUrl": "https://picsum.photos/seed/bricks-premium/800/600",
+      "imageHint": "brick wall texture"
+    },
+    {
+      "id": "concrete-bg",
+      "description": "Professional concrete casting",
+      "imageUrl": "https://picsum.photos/seed/concrete-premium/800/600",
+      "imageHint": "concrete architecture"
+    },
+    {
+      "id": "steel-bg",
+      "description": "High-grade structural steel reinforcement",
+      "imageUrl": "https://picsum.photos/seed/rebar-premium/800/600",
+      "imageHint": "structural steel"
+    }
+  ]
+}

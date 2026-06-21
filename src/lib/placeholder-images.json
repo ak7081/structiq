@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-civil",
+      "description": "Modern civil engineering skyscraper construction with structural blueprint overlays and architectural precision",
+      "imageUrl": "https://picsum.photos/seed/structiq-premium-99/1400/900",
+      "imageHint": "modern architecture skyscraper"
+    },
+    {
+      "id": "brick-bg",
+      "description": "Premium masonry construction",
+      "imageUrl": "https://picsum.photos/seed/bricks-premium/800/600",
+      "imageHint": "brick wall texture"
+    },
+    {
+      "id": "concrete-bg",
+      "description": "Professional concrete casting",
+      "imageUrl": "https://picsum.photos/seed/concrete-premium/800/600",
+      "imageHint": "concrete architecture"
+    },
+    {
+      "id": "steel-bg",
+      "description": "High-grade structural steel reinforcement",
+      "imageUrl": "https://picsum.photos/seed/rebar-premium/800/600",
+      "imageHint": "structural steel"
+    }
+  ]
+}
